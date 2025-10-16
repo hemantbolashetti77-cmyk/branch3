@@ -1,0 +1,8 @@
+name=input(str("Enter the Employee name "))
+id=input(int("Enter the Employee id"))
+age=input(int("Enter the Employee name "))
+salary=input(int("Enter the Employee name "))
+print(f"Employee name:{name}")
+print(f"Employee ID:{id}")
+print(f"Employee Age:{age}")
+print(f"Employee salary:{salary}")
